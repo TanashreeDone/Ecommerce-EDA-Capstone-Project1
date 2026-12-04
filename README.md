@@ -56,6 +56,22 @@ The original dataset contains approximately
 The complete dataset is not uploaded due to its
 large size and potential data-sharing restrictions.
 
+
+## Data Visualizations
+
+### Category Revenue
+![Category Revenue](visualizations/category_revenue.png)
+
+### Payment Revenue
+![Payment Revenue](visualizations/payment_revenue.png)
+
+### Monthly Revenue
+![Monthly Revenue](visualizations/monthly_revenue.png)
+
+### Yearly Revenue
+![Yearly Revenue](visualizations/yearly_revenue.png)
+
+
 ## Project Outcome
 
 This project helps understand e-commerce sales,

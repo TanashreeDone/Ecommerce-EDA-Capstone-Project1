@@ -72,6 +72,13 @@ large size and potential data-sharing restrictions.
 ![Yearly Revenue](visualizations/yearly_revenue.png)
 
 
+### Sample Dataset
+
+A sample of 1,000 cleaned transaction records is provided.
+
+[View Sample Dataset](data/sample_data.csv)
+
+
 ## Project Outcome
 
 This project helps understand e-commerce sales,

@@ -79,6 +79,16 @@ A sample of 1,000 cleaned transaction records is provided.
 [View Sample Dataset](data/sample_data.csv)
 
 
+## Project Report
+
+The detailed EDA report includes data cleaning,
+data quality analysis, visualizations, business
+insights and recommendations.
+
+[Download EDA Report](reports/EDA_Final_Report.docx)
+
+
+
 ## Project Outcome
 
 This project helps understand e-commerce sales,

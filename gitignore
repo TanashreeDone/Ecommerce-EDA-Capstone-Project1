@@ -1,9 +1,0 @@
-__pycache__/
-.ipynb_checkpoints/
-.venv/
-.env
-*.csv
-*.zip
-*.parquet
-
-!data/sample_data.csv
